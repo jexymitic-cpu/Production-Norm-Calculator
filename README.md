@@ -23,8 +23,8 @@ The project demonstrates how programming can be applied to manufacturing process
 
 ## Project Structure
 
-- `class Employee3.py` – Employee class
-- `class Production.py` – Production class
+- ` employee3.py` – Employee3.py
+- ` production.py` – Production.py
 - `machine.py` – Machine management
 - `main_production.py` – Main application
 
@@ -45,3 +45,8 @@ My professional goal is to combine manufacturing experience with IT technologies
 ## Project Status
 
 Educational project – continuous learning and development.
+## Program Execution
+
+Example of successful program execution.
+
+![Program Execution](execution.png)
